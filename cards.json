@@ -1,0 +1,662 @@
+{
+  "updated": "2026-12-01",
+  "levels": [
+    {
+      "id": 1,
+      "label": "Lehká"
+    },
+    {
+      "id": 2,
+      "label": "Střední"
+    },
+    {
+      "id": 3,
+      "label": "Pokročilá"
+    }
+  ],
+  "categories": [
+    {
+      "id": "vytezeni",
+      "label": "Vytěžení dokumentů",
+      "color": "blue"
+    },
+    {
+      "id": "analyza",
+      "label": "Analýza",
+      "color": "teal"
+    },
+    {
+      "id": "databaze",
+      "label": "Databáze",
+      "color": "green"
+    },
+    {
+      "id": "reserse",
+      "label": "Rešerše",
+      "color": "olive"
+    },
+    {
+      "id": "kontroly",
+      "label": "Kontroly",
+      "color": "red"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "color": "orange",
+      "subs": [
+        {
+          "id": "plany",
+          "label": "Plány"
+        },
+        {
+          "id": "data-meta",
+          "label": "Analýza dat z Meta a sítí"
+        },
+        {
+          "id": "design",
+          "label": "Design příspěvků"
+        },
+        {
+          "id": "video-audio",
+          "label": "Video a audio"
+        }
+      ]
+    },
+    {
+      "id": "agenti-claude",
+      "label": "Agenti v Claude",
+      "note": "jen Claude",
+      "color": "violet"
+    },
+    {
+      "id": "agenti-pc",
+      "label": "Agenti v Claude",
+      "note": "PC aplikace",
+      "color": "plum"
+    },
+    {
+      "id": "agenti-api",
+      "label": "Agenti v Claude",
+      "note": "API a git",
+      "color": "slate"
+    },
+    {
+      "id": "aplikace-web",
+      "label": "Aplikace a web",
+      "note": "git a hosting",
+      "color": "black"
+    }
+  ],
+  "cards": [
+    {
+      "id": "u01-dotaznik-noveho-klienta-a-onbo",
+      "number": "1",
+      "title": "Dotazník nového klienta a onboarding e-mail",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "analyza"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u02-smlouvy-podle-sablony",
+      "number": "2",
+      "title": "Smlouvy podle šablony",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "vytezeni"
+      ],
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u03-faktury-vytezeni-a-sjednoceni-",
+      "number": "3",
+      "title": "Faktury: vytěžení a sjednocení dat",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "vytezeni"
+      ],
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u04-zapisy-z-porad-z-plaudu-ukoly-",
+      "number": "4",
+      "title": "Zápisy z porad z Plaudu: úkoly a kalendář",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u05-navody-z-prepisu-jako-skill",
+      "number": "5",
+      "title": "Návody z přepisů jako skill",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-claude"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u06-rejstrik-klientu-napojeny-na-s",
+      "number": "6",
+      "title": "Rejstřík klientů napojený na složku",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "databaze"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u07-e-mailove-navody-pro-klienty-k",
+      "number": "7",
+      "title": "E-mailové návody pro klienty ke službě",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "reserse"
+      ],
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u08-automaticke-e-maily",
+      "number": "8",
+      "title": "Automatické e-maily",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u09-kontrola-gramatiky-tonu-a-vypo",
+      "number": "9",
+      "title": "Kontrola gramatiky, tónu a výpočtů",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "kontroly"
+      ],
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u10-kontrola-duplicit",
+      "number": "10",
+      "title": "Kontrola duplicit",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "kontroly"
+      ],
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u11-trideni-dat-ze-skenu-a-neuspor",
+      "number": "11",
+      "title": "Třídění dat ze skenů a neuspořádaných souborů",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "vytezeni"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u12-overovani-v-ares-vies-a-dalsic",
+      "number": "12",
+      "title": "Ověřování v ARES, VIES a dalších registrech",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "kontroly"
+      ],
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u13-automaticke-vyplnovani-online-",
+      "number": "13",
+      "title": "Automatické vyplňování online formulářů",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u14-hromadne-odesilani-formularu",
+      "number": "14",
+      "title": "Hromadné odesílání formulářů",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u15-isdoc-xml-a-xsd-v-praxi",
+      "number": "15",
+      "title": "ISDOC, XML a XSD v praxi",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "vytezeni"
+      ],
+      "level": 3,
+      "question": "Jaký účetní program používáte?",
+      "questionRequired": true
+    },
+    {
+      "id": "u16-webhooky-scraping-a-reserse",
+      "number": "16",
+      "title": "Webhooky, scraping a rešerše",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-api"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u17-ranni-priprava-pracovniho-mist",
+      "number": "17",
+      "title": "Ranní příprava pracovního místa",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u18-agent-stazeni-a-trideni-dokume",
+      "number": "18",
+      "title": "Agent: stažení a třídění dokumentů klientů",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u19-agent-uzaverka-klienta",
+      "number": "19",
+      "title": "Agent: uzávěrka klienta",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-pc"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u20-cenik-a-cenova-nabidka-jako-ht",
+      "number": "20",
+      "title": "Ceník a cenová nabídka jako HTML aplikace",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "aplikace-web"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u21-dopad-legislativnich-zmen-na-f",
+      "number": "21",
+      "title": "Dopad legislativních změn na firmu a klienty",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "reserse"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u22-newslettery-v-brand-designu",
+      "number": "22",
+      "title": "Newslettery v brand designu",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u23-obsahovy-kalendar-na-mesic-pod",
+      "number": "23",
+      "title": "Obsahový kalendář na měsíc podle dat z Meta",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "plany",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u24-sablony-v-canve-pres-konektor",
+      "number": "24",
+      "title": "Šablony v Canvě přes konektor",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u25-audit-webu",
+      "number": "25",
+      "title": "Audit webu",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "data-meta",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u26-rastrovy-obsah-v-higgsfieldu",
+      "number": "26",
+      "title": "Rastrový obsah v Higgsfieldu",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u27-vektorovy-obsah-bannery",
+      "number": "27",
+      "title": "Vektorový obsah: bannery",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u28-vektorovy-obsah-plakaty",
+      "number": "28",
+      "title": "Vektorový obsah: plakáty",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 1,
+      "ask": false
+    },
+    {
+      "id": "u29-vektorovy-obsah-animace",
+      "number": "29",
+      "title": "Vektorový obsah: animace",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u30-video-html-vektor-obsah-zvukov",
+      "number": "30",
+      "title": "Video/html/vektor obsah: zvukový asistent",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u31-video-produkt-se-stalym-vzhled",
+      "number": "31",
+      "title": "Video: produkt se stálým vzhledem",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "video-audio",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u32-video-prirozeny-pohyb-osoby",
+      "number": "32",
+      "title": "Video: přirozený pohyb osoby",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "video-audio",
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u33-video-osoba-s-konzistentnim-vz",
+      "number": "33",
+      "title": "Video: osoba s konzistentním vzhledem",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "video-audio",
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u34-audio-dabing-videa",
+      "number": "34",
+      "title": "Audio: dabing videa",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "video-audio",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u35-audio-hudebni-podkres-do-rekla",
+      "number": "35",
+      "title": "Audio: hudební podkres do reklamy",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "video-audio",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u36-brand-manual-pro-firmy",
+      "number": "36",
+      "title": "Brand manuál pro firmy",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u37-popisky-produktu-a-produktove-",
+      "number": "37",
+      "title": "Popisky produktů a produktové slovníčky",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u38-katalog-a-produktovy-list",
+      "number": "38",
+      "title": "Katalog a produktový list",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "marketing"
+      ],
+      "sub": "design",
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u39-sledovani-trendu-na-socialnich",
+      "number": "39",
+      "title": "Sledování trendů na sociálních sítích",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "reserse"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u40-vlastni-mcp-server",
+      "number": "40",
+      "title": "Vlastní MCP server",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "agenti-api"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u41-html-aplikace-pruvodce-vyberem",
+      "number": "41",
+      "title": "HTML aplikace: průvodce výběrem produktu",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "aplikace-web"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u42-html-aplikace-srovnani-produkt",
+      "number": "42",
+      "title": "HTML aplikace: srovnání produktů",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "aplikace-web"
+      ],
+      "level": 2,
+      "ask": false
+    },
+    {
+      "id": "u43-implementace-programu-tretich-",
+      "number": "43",
+      "title": "Implementace programů třetích stran",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "aplikace-web"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u44-faq-chatbot",
+      "number": "44",
+      "title": "FAQ chatbot",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "aplikace-web"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u45-git-a-github",
+      "number": "45",
+      "title": "Git a GitHub",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "aplikace-web"
+      ],
+      "level": 3,
+      "ask": false
+    },
+    {
+      "id": "u46-analyza-hodnoceni-a-recenzi",
+      "number": "46",
+      "title": "Analýza hodnocení a recenzí",
+      "annotation": "",
+      "learn": [],
+      "categories": [
+        "analyza"
+      ],
+      "level": 2,
+      "ask": false
+    }
+  ]
+}
