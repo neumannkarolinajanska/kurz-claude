@@ -93,7 +93,7 @@
       "id": "u01-dotaznik-noveho-klienta-a-onbo",
       "number": "1",
       "title": "Dotazník nového klienta a onboarding e-mail",
-      "annotation": "",
+      "annotation": "Claude navrhne dotazník pro nového klienta, vyhodnotí odpovědi a napíše uvítací e-mail s dalšími kroky.",
       "learn": [],
       "categories": [
         "analyza"
@@ -105,7 +105,7 @@
       "id": "u02-smlouvy-podle-sablony",
       "number": "2",
       "title": "Smlouvy podle šablony",
-      "annotation": "",
+      "annotation": "Nové smlouvy podle vaší vzorové: Claude doplní strany, ceny a termíny a ukáže, co se změnilo.",
       "learn": [],
       "categories": [
         "vytezeni"
@@ -117,7 +117,7 @@
       "id": "u03-faktury-vytezeni-a-sjednoceni-",
       "number": "3",
       "title": "Faktury: vytěžení a sjednocení dat",
-      "annotation": "",
+      "annotation": "Faktury od různých dodavatelů převedete do jedné přehledné tabulky se zkontrolovanými součty a DPH.",
       "learn": [],
       "categories": [
         "vytezeni"
@@ -129,7 +129,7 @@
       "id": "u04-zapisy-z-porad-z-plaudu-ukoly-",
       "number": "4",
       "title": "Zápisy z porad z Plaudu: úkoly a kalendář",
-      "annotation": "",
+      "annotation": "Z nahrávky porady vznikne zápis, seznam úkolů s termíny a události v kalendáři.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -141,7 +141,7 @@
       "id": "u05-navody-z-prepisu-jako-skill",
       "number": "5",
       "title": "Návody z přepisů jako skill",
-      "annotation": "",
+      "annotation": "Z nahraného školení nebo ukázky vznikne písemný návod, který Claude použije pokaždé stejně.",
       "learn": [],
       "categories": [
         "agenti-claude"
@@ -153,7 +153,7 @@
       "id": "u06-rejstrik-klientu-napojeny-na-s",
       "number": "6",
       "title": "Rejstřík klientů napojený na složku",
-      "annotation": "",
+      "annotation": "Claude projde složky s klienty a sestaví z nich přehlednou tabulku s kontakty, službami a termíny.",
       "learn": [],
       "categories": [
         "databaze"
@@ -165,7 +165,7 @@
       "id": "u07-e-mailove-navody-pro-klienty-k",
       "number": "7",
       "title": "E-mailové návody pro klienty ke službě",
-      "annotation": "",
+      "annotation": "Srozumitelné e-mailové návody pro klienty: co mají udělat, na jaký úřad, s jakým formulářem a do kdy.",
       "learn": [],
       "categories": [
         "reserse"
@@ -177,7 +177,7 @@
       "id": "u08-automaticke-e-maily",
       "number": "8",
       "title": "Automatické e-maily",
-      "annotation": "",
+      "annotation": "Opakované e-maily jako upomínky nebo potvrzení se připraví a odešlou samy podle tabulky.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -189,7 +189,7 @@
       "id": "u09-kontrola-gramatiky-tonu-a-vypo",
       "number": "9",
       "title": "Kontrola gramatiky, tónu a výpočtů",
-      "annotation": "",
+      "annotation": "Claude zkontroluje e-mail, nabídku nebo smlouvu: překlepy, tón vůči klientovi i výpočty.",
       "learn": [],
       "categories": [
         "kontroly"
@@ -201,7 +201,7 @@
       "id": "u10-kontrola-duplicit",
       "number": "10",
       "title": "Kontrola duplicit",
-      "annotation": "",
+      "annotation": "V tabulkách, seznamech klientů a fakturách najdete duplicity i s překlepy a různým zápisem.",
       "learn": [],
       "categories": [
         "kontroly"
@@ -213,7 +213,7 @@
       "id": "u11-trideni-dat-ze-skenu-a-neuspor",
       "number": "11",
       "title": "Třídění dat ze skenů a neuspořádaných souborů",
-      "annotation": "",
+      "annotation": "Skeny, fotky a různé tabulky Claude roztřídí a převede do jedné uspořádané tabulky.",
       "learn": [],
       "categories": [
         "vytezeni"
@@ -225,7 +225,7 @@
       "id": "u12-overovani-v-ares-vies-a-dalsic",
       "number": "12",
       "title": "Ověřování v ARES, VIES a dalších registrech",
-      "annotation": "",
+      "annotation": "Hromadné ověření IČO a DIČ v ARES, VIES a dalších registrech a porovnání s doklady.",
       "learn": [],
       "categories": [
         "kontroly"
@@ -237,7 +237,7 @@
       "id": "u13-automaticke-vyplnovani-online-",
       "number": "13",
       "title": "Automatické vyplňování online formulářů",
-      "annotation": "",
+      "annotation": "Claude vyplní webový formulář za vás podle údajů z tabulky nebo dokumentu.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -249,7 +249,7 @@
       "id": "u14-hromadne-odesilani-formularu",
       "number": "14",
       "title": "Hromadné odesílání formulářů",
-      "annotation": "",
+      "annotation": "Desítky formulářů vyplněné a odeslané najednou: jeden řádek tabulky, jeden formulář.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -261,7 +261,7 @@
       "id": "u15-isdoc-xml-a-xsd-v-praxi",
       "number": "15",
       "title": "ISDOC, XML a XSD v praxi",
-      "annotation": "",
+      "annotation": "Co je ISDOC, XML a XSD a jak z PDF faktury udělat soubor pro import do účetního programu.",
       "learn": [],
       "categories": [
         "vytezeni"
@@ -274,7 +274,7 @@
       "id": "u16-webhooky-scraping-a-reserse",
       "number": "16",
       "title": "Webhooky, scraping a rešerše",
-      "annotation": "",
+      "annotation": "Automatické stahování dat z webů a služeb a jejich posílání dál, bez ručního kopírování.",
       "learn": [],
       "categories": [
         "agenti-api"
@@ -286,7 +286,7 @@
       "id": "u17-ranni-priprava-pracovniho-mist",
       "number": "17",
       "title": "Ranní příprava pracovního místa",
-      "annotation": "",
+      "annotation": "Každé ráno hotový přehled schůzek, důležitých e-mailů a termínů na jednom místě.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -298,7 +298,7 @@
       "id": "u18-agent-stazeni-a-trideni-dokume",
       "number": "18",
       "title": "Agent: stažení a třídění dokumentů klientů",
-      "annotation": "",
+      "annotation": "Agent stáhne dokumenty klientů z e-mailu nebo portálu a roztřídí je do složek podle klienta a roku.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -310,7 +310,7 @@
       "id": "u19-agent-uzaverka-klienta",
       "number": "19",
       "title": "Agent: uzávěrka klienta",
-      "annotation": "",
+      "annotation": "Agent projde uzávěrku klienta krok za krokem a upozorní na chybějící doklady a nespárované platby.",
       "learn": [],
       "categories": [
         "agenti-pc"
@@ -322,7 +322,7 @@
       "id": "u20-cenik-a-cenova-nabidka-jako-ht",
       "number": "20",
       "title": "Ceník a cenová nabídka jako HTML aplikace",
-      "annotation": "",
+      "annotation": "Z vašeho ceníku vznikne jednoduchá aplikace, která sama spočítá cenovou nabídku.",
       "learn": [],
       "categories": [
         "aplikace-web"
@@ -334,7 +334,7 @@
       "id": "u21-dopad-legislativnich-zmen-na-f",
       "number": "21",
       "title": "Dopad legislativních změn na firmu a klienty",
-      "annotation": "",
+      "annotation": "Přehled, co se mění v zákonech, od kdy a koho z vašich klientů se to týká.",
       "learn": [],
       "categories": [
         "reserse"
@@ -346,7 +346,7 @@
       "id": "u22-newslettery-v-brand-designu",
       "number": "22",
       "title": "Newslettery v brand designu",
-      "annotation": "",
+      "annotation": "Newsletter ve vašich barvách a písmech: připravíte šablonu a Claude do ní doplní obsah.",
       "learn": [],
       "categories": [
         "marketing"
@@ -359,7 +359,7 @@
       "id": "u23-obsahovy-kalendar-na-mesic-pod",
       "number": "23",
       "title": "Obsahový kalendář na měsíc podle dat z Meta",
-      "annotation": "",
+      "annotation": "Z výsledků na Facebooku a Instagramu vznikne obsahový plán příspěvků na celý měsíc.",
       "learn": [],
       "categories": [
         "marketing"
@@ -372,7 +372,7 @@
       "id": "u24-sablony-v-canve-pres-konektor",
       "number": "24",
       "title": "Šablony v Canvě přes konektor",
-      "annotation": "",
+      "annotation": "Claude vyplní vaše šablony v Canvě texty, cenami a fotkami, třeba pro celou sérii příspěvků.",
       "learn": [],
       "categories": [
         "marketing"
@@ -385,7 +385,7 @@
       "id": "u25-audit-webu",
       "number": "25",
       "title": "Audit webu",
-      "annotation": "",
+      "annotation": "Rozbor vašeho webu nebo webu konkurence: obsah, vyhledávače, rychlost a co zlepšit.",
       "learn": [],
       "categories": [
         "marketing"
@@ -398,7 +398,7 @@
       "id": "u26-rastrovy-obsah-v-higgsfieldu",
       "number": "26",
       "title": "Rastrový obsah v Higgsfieldu",
-      "annotation": "",
+      "annotation": "Fotky a obrázky pro marketing vygenerované v Higgsfieldu podle zadání, které napíšete s Claudem.",
       "learn": [],
       "categories": [
         "marketing"
@@ -411,7 +411,7 @@
       "id": "u27-vektorovy-obsah-bannery",
       "number": "27",
       "title": "Vektorový obsah: bannery",
-      "annotation": "",
+      "annotation": "Reklamní bannery ve vašem brandu v různých rozměrech, které jdou dál upravovat.",
       "learn": [],
       "categories": [
         "marketing"
@@ -424,7 +424,7 @@
       "id": "u28-vektorovy-obsah-plakaty",
       "number": "28",
       "title": "Vektorový obsah: plakáty",
-      "annotation": "",
+      "annotation": "Plakáty pro tisk i online v několika variantách, ve vašich barvách a písmech.",
       "learn": [],
       "categories": [
         "marketing"
@@ -437,7 +437,7 @@
       "id": "u29-vektorovy-obsah-animace",
       "number": "29",
       "title": "Vektorový obsah: animace",
-      "annotation": "",
+      "annotation": "Rozpohybované logo, ikona nebo infografika pro web a sociální sítě.",
       "learn": [],
       "categories": [
         "marketing"
@@ -450,7 +450,7 @@
       "id": "u30-video-html-vektor-obsah-zvukov",
       "number": "30",
       "title": "Video/html/vektor obsah: zvukový asistent",
-      "annotation": "",
+      "annotation": "Maskot vaší značky, který mluví: návrh postavy, texty a hlas.",
       "learn": [],
       "categories": [
         "marketing"
@@ -463,7 +463,7 @@
       "id": "u31-video-produkt-se-stalym-vzhled",
       "number": "31",
       "title": "Video: produkt se stálým vzhledem",
-      "annotation": "",
+      "annotation": "Video s vaším produktem, který vypadá ve všech záběrech stejně.",
       "learn": [],
       "categories": [
         "marketing"
@@ -476,7 +476,7 @@
       "id": "u32-video-prirozeny-pohyb-osoby",
       "number": "32",
       "title": "Video: přirozený pohyb osoby",
-      "annotation": "",
+      "annotation": "Video s člověkem, který se hýbe a mluví přirozeně.",
       "learn": [],
       "categories": [
         "marketing"
@@ -489,7 +489,7 @@
       "id": "u33-video-osoba-s-konzistentnim-vz",
       "number": "33",
       "title": "Video: osoba s konzistentním vzhledem",
-      "annotation": "",
+      "annotation": "Série videí se stejnou osobou v různých prostředích.",
       "learn": [],
       "categories": [
         "marketing"
@@ -502,7 +502,7 @@
       "id": "u34-audio-dabing-videa",
       "number": "34",
       "title": "Audio: dabing videa",
-      "annotation": "",
+      "annotation": "Přeložení a namluvení videa do jiného jazyka, se souhlasem mluvčího.",
       "learn": [],
       "categories": [
         "marketing"
@@ -515,7 +515,7 @@
       "id": "u35-audio-hudebni-podkres-do-rekla",
       "number": "35",
       "title": "Audio: hudební podkres do reklamy",
-      "annotation": "",
+      "annotation": "Hudební podkres do reklamy vytvořený na míru její délce a náladě.",
       "learn": [],
       "categories": [
         "marketing"
@@ -528,7 +528,7 @@
       "id": "u36-brand-manual-pro-firmy",
       "number": "36",
       "title": "Brand manuál pro firmy",
-      "annotation": "",
+      "annotation": "Manuál vaší značky: barvy, písma, logo a tón textů v jednom dokumentu.",
       "learn": [],
       "categories": [
         "marketing"
@@ -541,7 +541,7 @@
       "id": "u37-popisky-produktu-a-produktove-",
       "number": "37",
       "title": "Popisky produktů a produktové slovníčky",
-      "annotation": "",
+      "annotation": "Jednotné popisky produktů pro e-shop včetně slovníčku pojmů a textů pro vyhledávače.",
       "learn": [],
       "categories": [
         "marketing"
@@ -553,7 +553,7 @@
       "id": "u38-katalog-a-produktovy-list",
       "number": "38",
       "title": "Katalog a produktový list",
-      "annotation": "",
+      "annotation": "Katalog nebo produktový list sestavený automaticky z tabulky produktů.",
       "learn": [],
       "categories": [
         "marketing"
@@ -566,7 +566,7 @@
       "id": "u39-sledovani-trendu-na-socialnich",
       "number": "39",
       "title": "Sledování trendů na sociálních sítích",
-      "annotation": "",
+      "annotation": "Co se ve vašem oboru děje na sociálních sítích: témata, formáty a hashtagy, které rostou.",
       "learn": [],
       "categories": [
         "reserse"
@@ -578,7 +578,7 @@
       "id": "u40-vlastni-mcp-server",
       "number": "40",
       "title": "Vlastní MCP server",
-      "annotation": "",
+      "annotation": "Napojení Clauda přímo na váš firemní systém, databázi nebo CRM.",
       "learn": [],
       "categories": [
         "agenti-api"
@@ -590,7 +590,7 @@
       "id": "u41-html-aplikace-pruvodce-vyberem",
       "number": "41",
       "title": "HTML aplikace: průvodce výběrem produktu",
-      "annotation": "",
+      "annotation": "Průvodce na web, který zákazníkovi pár otázkami doporučí vhodný produkt.",
       "learn": [],
       "categories": [
         "aplikace-web"
@@ -602,7 +602,7 @@
       "id": "u42-html-aplikace-srovnani-produkt",
       "number": "42",
       "title": "HTML aplikace: srovnání produktů",
-      "annotation": "",
+      "annotation": "Aplikace, ve které si zákazník porovná vybrané produkty vedle sebe.",
       "learn": [],
       "categories": [
         "aplikace-web"
@@ -614,7 +614,7 @@
       "id": "u43-implementace-programu-tretich-",
       "number": "43",
       "title": "Implementace programů třetích stran",
-      "annotation": "",
+      "annotation": "Napojení mapy, rezervací, plateb nebo účetního programu na váš web či systém.",
       "learn": [],
       "categories": [
         "aplikace-web"
@@ -626,7 +626,7 @@
       "id": "u44-faq-chatbot",
       "number": "44",
       "title": "FAQ chatbot",
-      "annotation": "",
+      "annotation": "Chatbot na web, který odpovídá na časté dotazy zákazníků podle vašich podkladů.",
       "learn": [],
       "categories": [
         "aplikace-web"
@@ -638,7 +638,7 @@
       "id": "u45-git-a-github",
       "number": "45",
       "title": "Git a GitHub",
-      "annotation": "",
+      "annotation": "Co je Git a GitHub a jak v nich bezpečně ukládat a sdílet vlastní aplikace.",
       "learn": [],
       "categories": [
         "aplikace-web"
@@ -650,7 +650,7 @@
       "id": "u46-analyza-hodnoceni-a-recenzi",
       "number": "46",
       "title": "Analýza hodnocení a recenzí",
-      "annotation": "",
+      "annotation": "Roztřídění recenzí z Googlu, Heureky a sítí: co zákazníci chválí a na co si stěžují.",
       "learn": [],
       "categories": [
         "analyza"
