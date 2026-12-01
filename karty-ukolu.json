@@ -1,0 +1,876 @@
+[
+  {
+    "cislo": "1",
+    "nazev": "Dotazník nového klienta a onboarding e-mail",
+    "kategorie": "analyza",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Nechte Clauda navrhnout otázky dotazníku podle vaší služby.",
+      "Využijte konektor Tally a sestavte online dotazník.",
+      "Claude z analyzovaných dotazníků shrne potřeby klienta a chybějící údaje.",
+      "Vytvořte onboarding e-mail: uvítání, další kroky a povinnosti klienta. Připravte i markdown dokument pro projekt, případně skill s povinnostmi klienta a firmy (primárně data, jak zasílat dokumenty apod.).",
+      "Uložte si postup jako šablonu – příště stačí vložit nový dotazník."
+    ],
+    "bonus": "Nového klienta zapište do tabulky ve složce (PC aplikace).",
+    "prompt": "Z přiloženého dotazníku klientů shrň jeho potřeby, rizika a chybějící údaje.\nPak napiš uvítací e-mail: co bude následovat, termíny a povinnosti klienta (podklady, plné moci, lhůty). Tón přátelský a věcný.",
+    "kategorie_nazev": "Analýza",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "2",
+    "nazev": "Smlouvy podle šablony",
+    "kategorie": "vytezeni-dokumentu",
+    "podkategorie": "",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Připravte vzorovou smlouvu a označte místa, která se mění: strany, ceny, termíny.",
+      "Zadejte údaje nové smlouvy z e-mailu, poznámky nebo objednávky.",
+      "Claude doplní údaje z ARES a zkontroluje čísla.",
+      "Nechte si označit nebo vypsat, co se oproti vzoru změnilo.",
+      "Exportujte do Wordu nebo PDF – formát zůstane podle šablony."
+    ],
+    "bonus": "Využijte předem vytvořený brand guide firmy.",
+    "prompt": "Podle přiložené vzorové smlouvy připrav novou pro odběratele, cenu a termín níže.\nNeměň text mimo označená místa. Na konci vypiš seznam všech změn oproti vzoru a údaje, které chybí.",
+    "kategorie_nazev": "Vytěžení dokumentů",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "3",
+    "nazev": "Faktury: vytěžení a sjednocení dat",
+    "kategorie": "vytezeni-dokumentu",
+    "podkategorie": "",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Nahrajte faktury – PDF, skeny i fotky od různých dodavatelů.",
+      "Určete jednotný formát: pevné sloupce, formát data a čísel.",
+      "Claude převede každou fakturu do stejné struktury.",
+      "Nechte zkontrolovat součty a DPH, sporné doklady dejte na zvláštní list.",
+      "Stáhněte Excel připravený k importu nebo dalšímu zpracování."
+    ],
+    "bonus": "",
+    "prompt": "Z přiložených faktur vytěž údaje do jedné tabulky: dodavatel, IČO, číslo, datum, splatnost, základ, DPH, celkem.\nData sjednoť (datum DD.MM.RRRR, čísla bez mezer). Doklady s chybou nebo chybějícím údajem dej na list „Ke kontrole“.",
+    "kategorie_nazev": "Vytěžení dokumentů",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "4",
+    "nazev": "Zápisy z porad z Plaudu: úkoly a kalendář",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Desktop + plugin",
+    "kroky": [
+      "Nahrajte export z Plaudu nebo text přepisu porady.",
+      "Nechte vytvořit zápis: shrnutí, rozhodnutí a úkoly s odpovědnými osobami.",
+      "Uložte úkoly do Excelu – tabulka úkolů, termínů a stavů.",
+      "Termíny zapište do kalendáře přes konektor, po vašem schválení.",
+      "Zabalte celý postup do agenta – pluginu nebo skillu."
+    ],
+    "bonus": "",
+    "prompt": "Z přepisu porady vytvoř stručný zápis: rozhodnutí, úkoly, kdo, do kdy.\nÚkoly přidej do tabulky Ukoly.xlsx. Termíny navrhni do kalendáře, ale před zapsáním mi je ukaž ke schválení.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "5",
+    "nazev": "Návody z přepisů jako skill",
+    "kategorie": "agenti-claude",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Nahrajte přepis vysvětlování – nahrávku školení nebo ukázky postupu.",
+      "Nechte sepsat návod: kroky, místa pro screenshoty, časté chyby.",
+      "Sjednoťte podobu – jedna šablona pro všechny návody ve firmě.",
+      "Vytvořte z toho skill, aby Claude psal návody vždy stejně.",
+      "Vyzkoušejte skill na dalším přepisu a doladěte ho podle výsledku."
+    ],
+    "bonus": "",
+    "prompt": "Z přepisu, kde kolega vysvětluje postup v programu, napiš návod krok za krokem.\nStruktura: k čemu to je, co potřebuji, kroky, časté chyby. Pak z této struktury vytvoř skill „návod z přepisu“.",
+    "kategorie_nazev": "Tvorba agentů v Claude (Claude)",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "6",
+    "nazev": "Rejstřík klientů napojený na složku",
+    "kategorie": "databaze",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Desktop",
+    "kroky": [
+      "Napojte složku s klienty – Claude Desktop k ní získá přístup.",
+      "Určete, co evidovat: IČO, kontakty, služby, termíny, stav.",
+      "Claude projde složky a sestaví z nich tabulku.",
+      "Nechte ověřit názvy, sídla a stav firem v ARES.",
+      "Rejstřík pravidelně aktualizujte při přidání nových složek."
+    ],
+    "bonus": "Práce s API při přidávání nových složek klientů.",
+    "prompt": "Projdi složku KLIENTI a vytvoř rejstřík klientů: název, IČO, kontakt, služby, poslední dokument.\nÚdaje ověř v ARES. Klienty bez IČO nebo s neaktivním stavem označ. Výsledek ulož jako Rejstrik.xlsx.",
+    "kategorie_nazev": "Databáze",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "7",
+    "nazev": "E-mailové návody pro klienty ke službě",
+    "kategorie": "reserse",
+    "podkategorie": "",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Popište službu a to, co musí klient udělat.",
+      "Nechte dohledat aktuální úřady, formuláře a lhůty z oficiálních webů.",
+      "Vytvořte slovníček pojmů a adresář kontaktů, které klient potřebuje.",
+      "Napište e-mailový návod – srozumitelně, krok za krokem, s odkazy.",
+      "Ověřte zdroje: každý údaj s odkazem a datem ověření."
+    ],
+    "bonus": "",
+    "prompt": "Napiš e-mailový návod pro klienta ke službě název služby.\nAktuální lhůty, formuláře a kontakty dohledej na oficiálních webech a uveď u nich zdroj. Přidej krátký slovníček a seznam, co má klient připravit.",
+    "kategorie_nazev": "Rešerše",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "8",
+    "nazev": "Automatické e-maily",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Desktop + konektor",
+    "kroky": [
+      "Vyberte opakované e-maily: upomínky, potvrzení, výzvy k podkladům.",
+      "Připravte šablony s místy pro jméno, částku a termín.",
+      "Napojte konektor pošty a tabulku s příjemci.",
+      "Naplánujte pravidelné odeslání, zpočátku jen jako koncepty.",
+      "Po pár kolech kontroly přepněte na ostré odesílání."
+    ],
+    "bonus": "Napojení na složku se seznamem klientů.",
+    "prompt": "Každý měsíc 25. vytvoř koncepty e-mailů klientům z tabulky Klienti.xlsx s výzvou k dodání podkladů.\nOslov jménem, uveď termín a chybějící doklady. E-maily nech jako koncepty ke kontrole, neodesílej.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "9",
+    "nazev": "Kontrola gramatiky, tónu a výpočtů",
+    "kategorie": "kontroly",
+    "podkategorie": "",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Vložte e-mail, nabídku, smlouvu nebo tabulku.",
+      "Řekněte, co kontrolovat: gramatiku, tón vůči klientovi, čísla.",
+      "Nechte vypsat seznam chyb s návrhem opravy.",
+      "Součty, procenta a DPH nechte znovu přepočítat.",
+      "Uložte si kontrolu jako skill – stejná kontrola na jedno slovo."
+    ],
+    "bonus": "",
+    "prompt": "Zkontroluj přiložený dokument: gramatiku, tón vůči klientovi a správnost všech výpočtů.\nVypiš tabulku nálezů: místo, problém, návrh opravy. Výpočty přepočítej a uveď správný výsledek.",
+    "kategorie_nazev": "Kontroly",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "10",
+    "nazev": "Kontrola duplicit",
+    "kategorie": "kontroly",
+    "podkategorie": "",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Nahrajte tabulky, seznamy klientů, faktury nebo soubory.",
+      "Určete, co je duplicita: stejné IČO, číslo faktury, e-mail, podobný název.",
+      "Nechte duplicity najít i s překlepy a různým zápisem.",
+      "Claude navrhne, který záznam ponechat – rozhodnutí je na vás.",
+      "Uložte čistou verzi, původní data zůstanou beze změny."
+    ],
+    "bonus": "",
+    "prompt": "V přiložené tabulce najdi duplicity podle IČO, e-mailu a podobného názvu firmy.\nZohledni překlepy a různé zápisy (s.r.o. / spol. s r.o.). Vypiš skupiny duplicit a navrhni, který záznam ponechat.",
+    "kategorie_nazev": "Kontroly",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "11",
+    "nazev": "Třídění dat ze skenů a neuspořádaných souborů",
+    "kategorie": "vytezeni-dokumentu",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Shromážděte skeny, fotky, e-maily a různé tabulky.",
+      "Navrhněte cílovou strukturu – jednu tabulku s jasnými sloupci.",
+      "Claude data přečte, rozpozná typ dokladu a roztřídí údaje.",
+      "Nečitelné nebo sporné hodnoty nechte označit zvlášť.",
+      "Proveďte namátkovou kontrolu a exportujte do Excelu."
+    ],
+    "bonus": "",
+    "prompt": "Projdi přiložené skeny a soubory a u každého urči typ dokumentu, datum, protistranu a částku.\nVše sjednoť do jedné tabulky. Hodnoty, kterými si nejsi jistý, označ a uveď proč.",
+    "kategorie_nazev": "Vytěžení dokumentů",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "12",
+    "nazev": "Ověřování v ARES, VIES a dalších registrech",
+    "kategorie": "kontroly",
+    "podkategorie": "",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Připravte seznam IČO nebo DIČ z faktur či tabulky.",
+      "Nechte údaje ověřit v ARES, VIES, registru plátců DPH a insolvenčním rejstříku.",
+      "Porovnejte název, sídlo, DIČ a stav firmy s doklady.",
+      "Nechte vypsat rozdíly – co nesedí a co je potřeba opravit.",
+      "Uložte kontrolu jako skill pro opakované ověření na jedno slovo."
+    ],
+    "bonus": "",
+    "prompt": "Ověř firmy z přiloženého seznamu v ARES a VIES.\nPorovnej název, sídlo a DIČ s tabulkou a zkontroluj, zda nejsou v likvidaci nebo nespolehlivým plátcem. Rozdíly vypiš i se zdrojem.",
+    "kategorie_nazev": "Kontroly",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "13",
+    "nazev": "Automatické vyplňování online formulářů",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Desktop + Chrome",
+    "kroky": [
+      "Vyberte webový formulář, který opakovaně vyplňujete ručně.",
+      "Připravte tabulku nebo dokument s údaji.",
+      "Claude v prohlížeči vyplní pole podle dat.",
+      "Před odesláním vše zkontrolujte – odeslání vždy potvrzujete vy.",
+      "Ošetřete chyby: co dělat, když pole chybí nebo se formulář změní."
+    ],
+    "bonus": "",
+    "prompt": "Otevři formulář adresa formuláře a vyplň ho údaji z 1. řádku tabulky Data.xlsx.\nNeodesílej ho – po vyplnění mi ukaž shrnutí a pole, která jsi nevyplnil.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "14",
+    "nazev": "Hromadné odesílání formulářů",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Desktop + Chrome",
+    "kroky": [
+      "Připravte tabulku záznamů – jeden řádek = jeden formulář.",
+      "Otestujte na jednom řádku, že vyplnění sedí.",
+      "Spusťte dávku, Claude vyplní formuláře jeden po druhém.",
+      "Odeslání schvalujte po dávkách s kontrolou shrnutí.",
+      "Vyhodnoťte protokol: odesláno, chyba, přeskočeno."
+    ],
+    "bonus": "",
+    "prompt": "Pro každý řádek tabulky Zadosti.xlsx vyplň formulář adresa formuláře.\nPo každých 5 záznamech zastav a ukaž mi shrnutí ke schválení. Výsledek každého řádku zapiš do sloupce Stav.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "15",
+    "nazev": "ISDOC, XML a XSD v praxi",
+    "kategorie": "vytezeni-dokumentu",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Pochopte, co je XML a XSD a proč je program vyžaduje.",
+      "Získejte vzor a schéma – export z účetního programu a jeho XSD, případně online rešerší.",
+      "Nechte převést doklady z PDF faktury do ISDOC nebo jiného XML.",
+      "Claude ověří proti XSD, že soubor projde.",
+      "Proveďte zkušební import do účetního programu."
+    ],
+    "bonus": "",
+    "prompt": "Převeď přiloženou fakturu do formátu ISDOC 6.0.2.\nDrž se struktury přiloženého vzoru, výsledek ověř proti XSD a vypiš případné chyby. Soubor pojmenuj číslem faktury.",
+    "kategorie_nazev": "Vytěžení dokumentů",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "16",
+    "nazev": "Webhooky, scraping a rešerše",
+    "kategorie": "agenti-api",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Claude Code / API",
+    "kroky": [
+      "Ujasněte si pojmy webhook, API a scraping – kdy co použít.",
+      "Vyberte zdroj dat: web, službu nebo formulář, který posílá data.",
+      "Claude Code napíše skript nebo napojení pro stahování.",
+      "Data nechte Clauda zpracovat: shrnutí, třídění, upozornění.",
+      "Spouštějte pravidelně – plánovanou úlohou nebo reakcí na webhook."
+    ],
+    "bonus": "",
+    "prompt": "Napiš skript, který každý den stáhne nové zakázky z webu X a uloží je do tabulky.\nU každé zakázky doplň krátké shrnutí. Respektuj podmínky webu a nestahuj víc, než je potřeba.",
+    "kategorie_nazev": "Tvorba agentů v Claude (API a git)",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "17",
+    "nazev": "Ranní příprava pracovního místa",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Desktop",
+    "kroky": [
+      "Sepište ranní rutinu – co každé ráno kontrolujete a otevíráte.",
+      "Napojte zdroje: e-mail, kalendář, složky, úkoly.",
+      "Vytvořte ranní přehled schůzek, důležitých e-mailů a termínů.",
+      "Naplánujte úlohu, která se spustí sama každý pracovní den.",
+      "Obsah přehledu dolaďte – přidejte nebo uberte podle potřeby."
+    ],
+    "bonus": "",
+    "prompt": "Každý pracovní den v 7:30 připrav ranní přehled: dnešní schůzky, důležité nepřečtené e-maily a termíny tento týden.\nZačni tím nejdůležitějším. Na nic neodpovídej, jen shrň.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "18",
+    "nazev": "Agent: stažení a třídění dokumentů klientů",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Desktop",
+    "kroky": [
+      "Určete zdroj dokumentů: e-mail, portál, sdílená složka.",
+      "Nastavte strukturu složek klient / rok / typ dokladu.",
+      "Claude u každého dokumentu rozpozná klienta, rok a typ.",
+      "Soubory se ukládají s jednotnými názvy.",
+      "Agent běží pravidelně sám a hlásí výsledek."
+    ],
+    "bonus": "",
+    "prompt": "Projdi nové přílohy v e-mailu a ulož je do složky KLIENTI / klient / rok / typ.\nSoubory pojmenuj datum_klient_typ. Co nedokážeš přiřadit, dej do složky K roztřídění a napiš proč.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "19",
+    "nazev": "Agent: uzávěrka klienta",
+    "kategorie": "agenti-pc",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Desktop",
+    "kroky": [
+      "Sepište kroky uzávěrky – co se kontroluje a v jakém pořadí.",
+      "Připravte podklady: složku klienta, výpisy, faktury, saldo.",
+      "Agent projde kontroly – chybějící doklady, nespárované platby.",
+      "Vygenerujte přehled stavu uzávěrky a seznam úkolů.",
+      "Připravte e-mail klientovi s tím, co od něj ještě potřebujete."
+    ],
+    "bonus": "",
+    "prompt": "Proveď uzávěrku klienta název, měsíc podle kontrolního seznamu Uzaverka.md.\nZkontroluj úplnost dokladů a spárování plateb. Vytvoř přehled stavu a návrh e-mailu klientovi s chybějícími podklady.",
+    "kategorie_nazev": "Tvorba agentů v Claude (PC aplikace)",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "20",
+    "nazev": "Ceník a cenová nabídka jako HTML aplikace",
+    "kategorie": "aplikace-web",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai (artefakt)",
+    "kroky": [
+      "Připravte ceník: položky, ceny, jednotky, slevy.",
+      "Navrhněte aplikaci – výběr služeb, množství, automatický výpočet.",
+      "Claude vytvoří HTML aplikaci jako artefakt.",
+      "Přidejte export hotové nabídky do PDF pro klienta.",
+      "Sdílejte s kolegy odkazem nebo souborem, který funguje v prohlížeči."
+    ],
+    "bonus": "",
+    "prompt": "Z přiloženého ceníku vytvoř HTML aplikaci pro cenovou nabídku.\nUživatel vybere služby a množství, aplikace spočítá cenu bez DPH, DPH a celkem a připraví nabídku k tisku do PDF.",
+    "kategorie_nazev": "Aplikace a web",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "21",
+    "nazev": "Dopad legislativních změn na firmu a klienty",
+    "kategorie": "reserse",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Desktop",
+    "kroky": [
+      "Vymezte sledované oblasti: daně, mzdy, DPH, odpady, BOZP…",
+      "Určete oficiální zdroje – Sbírka zákonů, finanční správa, ministerstva.",
+      "Nechte vyhodnotit, co se mění, od kdy a koho se to týká.",
+      "Přiřaďte dopad klientům – koho se změna týká a co musí udělat.",
+      "Nastavte pravidelnou měsíční kontrolu bez opakování starých zpráv."
+    ],
+    "bonus": "",
+    "prompt": "Zkontroluj na oficiálních zdrojích změny za poslední měsíc v oblastech DPH, mzdy, účetnictví.\nU každé změny uveď platnost od, koho se týká a odkaz. Pak urči, kterých klientů z tabulky Klienti.xlsx se dotkne.",
+    "kategorie_nazev": "Rešerše",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "22",
+    "nazev": "Newslettery v brand designu",
+    "kategorie": "marketing",
+    "podkategorie": "Design",
+    "uroven": "stredni",
+    "prostredi": "Desktop + konektor",
+    "kroky": [
+      "Připravte brand podklady: barvy, písma, logo, tón komunikace.",
+      "Vytvořte HTML šablonu newsletteru v brand designu.",
+      "Dodejte obsah – novinky, články, akce.",
+      "Claude vloží obsah do šablony a newsletter sestaví.",
+      "Automatizujte pravidelný koncept do e-mailu ke kontrole."
+    ],
+    "bonus": "",
+    "prompt": "Podle brand manuálu vytvoř HTML šablonu newsletteru a vlož do ní tyto 3 novinky.\nDrž barvy, písmo a tón značky. Hotový newsletter ulož jako koncept e-mailu ke kontrole.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "23",
+    "nazev": "Obsahový kalendář na měsíc podle dat z Meta",
+    "kategorie": "marketing",
+    "podkategorie": "Plány",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Napojte data z Meta konektorem nebo exportem statistik.",
+      "Nechte vyhodnotit, co fungovalo: formáty, témata, časy, slabé a silné stránky.",
+      "Zadejte cíle měsíce – akce, produkty, sezónní témata.",
+      "Vytvořte kalendář s daty, tématy, formáty a texty příspěvků.",
+      "Na konci měsíce porovnejte plán s výsledky."
+    ],
+    "bonus": "",
+    "prompt": "Z dat Meta za poslední 3 měsíce zjisti, které příspěvky měly nejlepší dosah a interakce.\nPodle toho navrhni obsahový kalendář na příští měsíc: datum, platforma, formát, téma a návrh textu.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "24",
+    "nazev": "Šablony v Canvě přes konektor",
+    "kategorie": "marketing",
+    "podkategorie": "Design příspěvků",
+    "uroven": "lehka",
+    "prostredi": "Claude.ai + Canva",
+    "kroky": [
+      "Připojte v Claude konektor Canva.",
+      "Vyberte brand šablonu s poli pro text a obrázky.",
+      "Dodejte texty, ceny, fotky nebo data z tabulky.",
+      "Claude šablonu vyplní a vytvoří hotové návrhy.",
+      "Návrhy dolaďte v Canvě a stáhněte."
+    ],
+    "bonus": "",
+    "prompt": "V Canvě najdi naši šablonu Akce měsíce a vyplň ji pro každý produkt z přiložené tabulky.\nPoužij název, cenu a fotku produktu. Pošli mi odkazy na hotové návrhy.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "25",
+    "nazev": "Audit webu",
+    "kategorie": "marketing",
+    "podkategorie": "Analýza",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Zadejte adresu vlastního webu nebo webu konkurence.",
+      "Určete oblasti auditu: obsah, SEO, rychlost, přístupnost, konverze.",
+      "Claude projde stránky a sepíše nálezy.",
+      "Seřaďte nálezy podle priority – co opravit hned a co později.",
+      "Připravte plán úprav s konkrétními úkoly pro web."
+    ],
+    "bonus": "",
+    "prompt": "Proveď audit webu adresa: obsah, SEO, srozumitelnost nabídky, kontakty a mobilní zobrazení.\nNálezy seřaď podle dopadu a ke každému napiš konkrétní doporučení.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "26",
+    "nazev": "Rastrový obsah v Higgsfieldu",
+    "kategorie": "marketing",
+    "podkategorie": "Design příspěvků",
+    "uroven": "stredni",
+    "prostredi": "Claude + Higgsfield",
+    "kroky": [
+      "Ujasněte si zadání: účel obrázku, formát, styl značky.",
+      "S Claudem napište prompt – popis scény, světla a kompozice.",
+      "Vygenerujte v Higgsfieldu několik variant.",
+      "Vyberte nejlepší a dolaďte detaily a pozadí.",
+      "Připravte formáty pro web a sociální sítě."
+    ],
+    "bonus": "",
+    "prompt": "Napiš mi prompt pro Higgsfield na produktovou fotku kávy na dřevěném stole.\nPopiš kompozici, světlo, styl a barvy podle našeho brandu. Přidej 3 varianty a negativní prompt.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "27",
+    "nazev": "Vektorový obsah: bannery",
+    "kategorie": "marketing",
+    "podkategorie": "Design příspěvků",
+    "uroven": "lehka",
+    "prostredi": "Claude + Adobe",
+    "kroky": [
+      "Zadejte rozměry a účel: web, e-shop, reklamní síť.",
+      "Dodejte brand podklady – logo, barvy, písma.",
+      "Claude vytvoří návrh banneru v SVG.",
+      "Dolaďte ho v Adobe Illustratoru nebo Expressu.",
+      "Exportujte celou sadu rozměrů najednou."
+    ],
+    "bonus": "",
+    "prompt": "Vytvoř SVG banner 970×250 px pro akci „Zimní sleva 20 %“.\nPoužij naše barvy a logo, výrazný nadpis a tlačítko. Připrav i verze 300×250 a 728×90.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "28",
+    "nazev": "Vektorový obsah: plakáty",
+    "kategorie": "marketing",
+    "podkategorie": "Design příspěvků",
+    "uroven": "lehka",
+    "prostredi": "Claude + Adobe",
+    "kroky": [
+      "Připravte obsah plakátu: nadpis, datum, místo, kontakt.",
+      "Zvolte formát – A3, A2, pro tisk nebo online.",
+      "Claude navrhne 2–3 vektorové varianty.",
+      "V Adobe dolaďte typografii a detaily pro tisk.",
+      "Připravte tisková data: PDF se spadávkou a ořezovými značkami."
+    ],
+    "bonus": "",
+    "prompt": "Navrhni vektorový plakát A3 na akci, datum, místo.\nPřiprav 3 varianty rozvržení v našem brandu, text čitelný z dálky. Výstup jako SVG.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Lehká"
+  },
+  {
+    "cislo": "29",
+    "nazev": "Vektorový obsah: animace",
+    "kategorie": "marketing",
+    "podkategorie": "Design příspěvků",
+    "uroven": "stredni",
+    "prostredi": "Claude + Adobe",
+    "kroky": [
+      "Vyberte, co rozpohybovat: logo, ikonu, infografiku.",
+      "Popište pohyb – co se hýbe, jak dlouho a jak plynule.",
+      "Claude vytvoří animované SVG nebo HTML.",
+      "Dolaďte animaci v After Effects nebo Animate.",
+      "Exportujte jako GIF, MP4 nebo animaci pro web."
+    ],
+    "bonus": "",
+    "prompt": "Rozpohybuj naše logo (přiložené SVG): postupné vykreslení a jemný odraz, délka 3 s.\nVýstup jako animované SVG pro web, plynulé a bez blikání.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "30",
+    "nazev": "Video/html/vektor obsah: zvukový asistent",
+    "kategorie": "marketing",
+    "podkategorie": "Design příspěvků",
+    "uroven": "pokrocila",
+    "prostredi": "Claude + Adobe",
+    "kroky": [
+      "Navrhněte vektorového maskota ve stylu značky.",
+      "Napište, co má říkat: pozdravy, krátké rady, odpovědi.",
+      "Vytvořte hlasový výstup, např. v ElevenLabs.",
+      "Spojte obraz a zvuk – animace úst a gest podle řeči.",
+      "Vložte na web asistenta, který vítá a radí návštěvníkům."
+    ],
+    "bonus": "",
+    "prompt": "Navrhni vektorového maskota pro naši firmu a napiš 5 krátkých hlášek, kterými vítá návštěvníky webu.\nPřidej popis jeho hlasu a pohybů pro animaci.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "31",
+    "nazev": "Video: produkt se stálým vzhledem",
+    "kategorie": "marketing",
+    "podkategorie": "Video a audio",
+    "uroven": "stredni",
+    "prostredi": "Claude + Higgsfield",
+    "kroky": [
+      "Připravte fotky produktu z několika úhlů na čistém pozadí.",
+      "Popište scénu: prostředí, pohyb kamery, náladu.",
+      "Vygenerujte záběry v Higgsfieldu s referencí produktu.",
+      "Hlídejte konzistenci – tvar, barvy a logo stejné ve všech záběrech.",
+      "Sestavte video: střih, text a hudba."
+    ],
+    "bonus": "",
+    "prompt": "Napiš 4 prompty pro Higgsfield na video naší láhve na vodu – hory, město, posilovna, kancelář.\nV každém zdůrazni, že produkt musí zůstat stejný: tvar, barva, logo. Přidej pohyb kamery.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "32",
+    "nazev": "Video: přirozený pohyb osoby",
+    "kategorie": "marketing",
+    "podkategorie": "Video a audio",
+    "uroven": "pokrocila",
+    "prostredi": "Claude + Higgsfield",
+    "kroky": [
+      "Zvolte typ záběru: chůze, gesta, mluvení do kamery.",
+      "Připravte referenci – fotku osoby nebo popis postavy.",
+      "Přesně popište pohyb: tempo, směr, mimiku.",
+      "Generujte víc pokusů a vyberte nejpřirozenější.",
+      "Ohlídejte detaily – ruce, oči, plynulost pohybu."
+    ],
+    "bonus": "",
+    "prompt": "Napiš prompt pro Higgsfield: žena prochází kanceláří a usměje se do kamery, 5 s.\nPopiš přirozenou chůzi, tempo, světlo a pohyb kamery. Uveď, čeho se vyvarovat (trhaný pohyb, deformace rukou).",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "33",
+    "nazev": "Video: osoba s konzistentním vzhledem",
+    "kategorie": "marketing",
+    "podkategorie": "Video a audio",
+    "uroven": "pokrocila",
+    "prostredi": "Claude + Higgsfield",
+    "kroky": [
+      "Vytvořte referenci osoby – sadu fotek nebo vygenerovanou postavu.",
+      "Uložte si postavu pro všechna videa.",
+      "Napište sérii scén: různá prostředí, stejný člověk.",
+      "Generujte a porovnávejte – obličej, vlasy a oblečení musí sedět.",
+      "Sestavte sérii kampaně s jednou tváří značky."
+    ],
+    "bonus": "",
+    "prompt": "Popiš postavu tvář naší značky tak, aby šla opakovaně použít v Higgsfieldu: vzhled, vlasy, oblečení.\nPak napiš 3 scény s touto postavou, ve kterých se vzhled nesmí změnit.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "34",
+    "nazev": "Audio: dabing videa",
+    "kategorie": "marketing",
+    "podkategorie": "Video a audio",
+    "uroven": "stredni",
+    "prostredi": "Claude + ElevenLabs",
+    "kroky": [
+      "Připravte video a původní zvuk nebo přepis.",
+      "Claude text přeloží a zkrátí podle časování.",
+      "Vyberte nebo naklonujte hlas v ElevenLabs (se souhlasem mluvčího).",
+      "Vygenerujte dabing a slaďte ho s obrazem.",
+      "Zkontrolujte výslovnost názvů, čísel a odborných pojmů."
+    ],
+    "bonus": "",
+    "prompt": "Přelož přepis videa do němčiny tak, aby věty časově odpovídaly originálu (časy přiloženy).\nZachovej tón, názvy produktů nepřekládej. Připrav text pro dabing v ElevenLabs.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "35",
+    "nazev": "Audio: hudební podkres do reklamy",
+    "kategorie": "marketing",
+    "podkategorie": "Video a audio",
+    "uroven": "stredni",
+    "prostredi": "Claude + ElevenLabs",
+    "kroky": [
+      "Popište reklamu: délku, náladu, cílovou skupinu.",
+      "Napište hudební zadání – žánr, tempo, nástroje, gradaci.",
+      "Vygenerujte varianty v ElevenLabs nebo Higgsfieldu.",
+      "Slaďte hudbu s videem, střih podle rytmu.",
+      "Ověřte licenci a podmínky komerčního použití."
+    ],
+    "bonus": "",
+    "prompt": "Pro 30s reklamu na e-shop s outdoorovým vybavením navrhni hudební zadání: žánr, tempo, nástroje, nálada a gradace.\nNapiš 3 varianty promptu pro generátor hudby.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "36",
+    "nazev": "Brand manuál pro firmy",
+    "kategorie": "marketing",
+    "podkategorie": "Design",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Sesbírejte podklady: logo, barvy, písma, ukázky komunikace.",
+      "Nechte popsat značku – hodnoty, tón, cílovou skupinu.",
+      "Vytvořte pravidla pro barvy, typografii, logo a tón textů.",
+      "Přidejte ukázky použití: správně / špatně, šablony.",
+      "Exportujte manuál jako PDF nebo web pro celou firmu."
+    ],
+    "bonus": "",
+    "prompt": "Z přiložených materiálů vytvoř brand manuál firmy název: logo, barvy s kódy, písma, tón komunikace a ukázky správně / špatně.\nVýstup jako přehledné PDF.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "37",
+    "nazev": "Popisky produktů a produktové slovníčky",
+    "kategorie": "marketing",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai (artefakt)",
+    "kroky": [
+      "Nahrajte produktová data: parametry, materiály, použití.",
+      "Vytvořte slovníček pojmů – jednotnou terminologii pro všechny popisky.",
+      "Nechte napsat krátký a dlouhý popis včetně SEO.",
+      "Sjednoťte tón v celém katalogu.",
+      "Postavte interaktivní aplikaci pro vyhledávání v produktech a pojmech."
+    ],
+    "bonus": "",
+    "prompt": "Z tabulky produktů vytvoř nejdřív slovníček pojmů a pak popisky: krátký (160 znaků) a dlouhý (600 znaků).\nPoužívej jen pojmy ze slovníčku a tón podle brand manuálu.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "38",
+    "nazev": "Katalog a produktový list",
+    "kategorie": "marketing",
+    "podkategorie": "Design",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Připravte tabulku produktů s parametry, cenami a fotkami.",
+      "Navrhněte rozvržení: stránku produktu, obsah, titulní stranu.",
+      "Claude sestaví katalog z dat.",
+      "Zkontrolujte ceny a údaje proti tabulce.",
+      "Exportujte PDF k tisku i pro web."
+    ],
+    "bonus": "",
+    "prompt": "Z tabulky Produkty.xlsx vytvoř katalog A4, jeden produkt na stranu: foto, název, popis, parametry a cena.\nPřidej obsah a titulní stranu v našem brandu. Ceny zkontroluj proti tabulce.",
+    "kategorie_nazev": "Marketing",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "39",
+    "nazev": "Sledování trendů na sociálních sítích",
+    "kategorie": "reserse",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai (Research)",
+    "kroky": [
+      "Vymezte téma a sítě: obor, konkurenci, platformy.",
+      "Spusťte hloubkovou rešerši – režim Research v Claude, konektory, exporty.",
+      "Nechte vyhodnotit témata, formáty, hashtagy a tempo růstu.",
+      "Převeďte zjištění na doporučení pro vaši značku.",
+      "Opakujte pravidelně jako měsíční přehled trendů."
+    ],
+    "bonus": "",
+    "prompt": "Proveď hloubkovou rešerši trendů v oboru udržitelná móda na Instagramu a TikToku za poslední měsíc.\nUveď témata, formáty a příklady se zdroji a navrhni 5 nápadů pro naši značku.",
+    "kategorie_nazev": "Rešerše",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "40",
+    "nazev": "Vlastní MCP server",
+    "kategorie": "agenti-api",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Claude Code",
+    "kroky": [
+      "Pochopte, co je MCP – most mezi Claudem a vaším systémem.",
+      "Vyberte systém k napojení: interní databázi, CRM, API.",
+      "Claude Code napíše MCP server.",
+      "Připojte server v Claude Desktop nebo Claude Code.",
+      "Otestujte a zabezpečte – jen nutná práva, žádná hesla v kódu."
+    ],
+    "bonus": "",
+    "prompt": "Vytvoř MCP server, který Claudovi umožní číst zakázky z naší databáze.\nNabídni nástroje vyhledat a zobrazit zakázku, pouze pro čtení. Přidej návod, jak ho připojit do Claude Desktop.",
+    "kategorie_nazev": "Tvorba agentů v Claude (API a git)",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "41",
+    "nazev": "HTML aplikace: průvodce výběrem produktu",
+    "kategorie": "aplikace-web",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai (artefakt)",
+    "kroky": [
+      "Sepište rozhodovací otázky – na co se musíte zákazníka zeptat.",
+      "Propojte otázky s produkty: která odpověď vede ke kterému produktu.",
+      "Claude vytvoří interaktivního průvodce.",
+      "Otestujte na zákaznících, zda vede k rozumným doporučením.",
+      "Vložte průvodce na web jako stránku nebo do e-shopu."
+    ],
+    "bonus": "",
+    "prompt": "Vytvoř HTML průvodce výběrem kávovaru: 5 otázek (rozpočet, počet šálků, druh kávy…).\nPodle odpovědí doporuč 1–3 produkty z přiložené tabulky a krátce zdůvodni proč.",
+    "kategorie_nazev": "Aplikace a web",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "42",
+    "nazev": "HTML aplikace: srovnání produktů",
+    "kategorie": "aplikace-web",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai (artefakt)",
+    "kroky": [
+      "Připravte data produktů s parametry ve stejné struktuře.",
+      "Vyberte parametry důležité pro zákazníka.",
+      "Claude vytvoří aplikaci s výběrem produktů a srovnávací tabulkou.",
+      "Přidejte filtry: cena, parametry, dostupnost.",
+      "Vložte na web jako samostatnou stránku nebo část e-shopu."
+    ],
+    "bonus": "",
+    "prompt": "Z tabulky produktů vytvoř HTML aplikaci, kde si zákazník vybere 2–4 produkty a uvidí je vedle sebe.\nZvýrazni rozdíly a přidej filtr podle ceny a parametrů.",
+    "kategorie_nazev": "Aplikace a web",
+    "uroven_nazev": "Střední"
+  },
+  {
+    "cislo": "43",
+    "nazev": "Implementace programů třetích stran",
+    "kategorie": "aplikace-web",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Claude Code",
+    "kroky": [
+      "Vyberte službu: mapy, rezervace, platby, účetní software.",
+      "Zjistěte možnosti napojení – API, widget, export a import.",
+      "Claude Code připraví integraci.",
+      "Ošetřete API klíče a práva – bezpečně, mimo kód.",
+      "Otestujte nejdřív na testovacích datech, pak nasaďte."
+    ],
+    "bonus": "",
+    "prompt": "Do našeho webu vlož mapu poboček z přiložené tabulky adres.\nPoužij Mapy.cz nebo Google Maps API a klíč načítej z konfigurace, ne z kódu. Popiš, jak klíč získat.",
+    "kategorie_nazev": "Aplikace a web",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "44",
+    "nazev": "FAQ chatbot",
+    "kategorie": "aplikace-web",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Claude API / web",
+    "kroky": [
+      "Sesbírejte otázky a odpovědi z e-mailů, dotazů zákazníků a dokumentů.",
+      "Vytvořte znalostní bázi – ověřené odpovědi v jednom dokumentu.",
+      "Nechte postavit chatbota přes Claude API nebo artefakt s chatem.",
+      "Nastavte hranice: na co neodpovídá a kdy předá člověku.",
+      "Otestujte zkušebními otázkami, pak nasaďte na web."
+    ],
+    "bonus": "",
+    "prompt": "Z přiložených dotazů zákazníků vytvoř FAQ a chatbota, který odpovídá jen podle tohoto FAQ.\nKdyž odpověď nezná, nabídne kontakt na podporu. Tón přátelský a stručný.",
+    "kategorie_nazev": "Aplikace a web",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "45",
+    "nazev": "Git a GitHub",
+    "kategorie": "aplikace-web",
+    "podkategorie": "",
+    "uroven": "pokrocila",
+    "prostredi": "Claude Code",
+    "kroky": [
+      "Pochopte základní pojmy: repozitář, commit, větev, pull request.",
+      "Založte na GitHubu repozitář pro váš projekt.",
+      "Claude Code za vás ukládá a popisuje změny.",
+      "Vracejte se v historii a obnovujte předchozí verze.",
+      "Publikujte přes GitHub Pages nebo napojený hosting."
+    ],
+    "bonus": "",
+    "prompt": "Založ git repozitář pro tento projekt, udělej první commit a nahraj ho na GitHub jako soukromý repozitář.\nKaždý krok mi vysvětli jednou větou.",
+    "kategorie_nazev": "Aplikace a web",
+    "uroven_nazev": "Pokročilá"
+  },
+  {
+    "cislo": "46",
+    "nazev": "Analýza hodnocení a recenzí",
+    "kategorie": "analyza",
+    "podkategorie": "",
+    "uroven": "stredni",
+    "prostredi": "Claude.ai / Desktop",
+    "kroky": [
+      "Sesbírejte recenze z Googlu, Heureky a sociálních sítí – export.",
+      "Nechte je roztřídit podle témat, nálady a opakovaných stížností.",
+      "Najděte, co hodnocení zvyšuje a co snižuje.",
+      "Připravte konkrétní doporučení pro firmu.",
+      "Navrhněte odpovědi na negativní recenze."
+    ],
+    "bonus": "",
+    "prompt": "Analyzuj přiložené recenze: rozděl je podle témat a nálady, najdi 5 nejčastějších stížností a 5 věcí, které zákazníci chválí.\nNavrhni zlepšení a odpovědi na 3 nejhorší recenze.",
+    "kategorie_nazev": "Analýza",
+    "uroven_nazev": "Střední"
+  }
+]
