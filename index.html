@@ -362,9 +362,32 @@ footer:empty{display:none}
   const cardsIn = catId => catId === "all" ? DATA.cards : DATA.cards.filter(c => (c.categories || []).includes(catId));
   const plural = (n, a, b, c) => n === 1 ? a : (n >= 2 && n <= 4 ? b : c);
 
-  fetch("cards.json", { cache: "no-store" })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => {
+  // Karty: základ (kategorie, úrovně, záloha karet) je v cards.json na webu,
+  // aktuální seznam karet posílá skript dotazníku z karty-ukolu.json na Disku.
+  const zive = () => {
+    if (!CFG.ENDPOINT) return Promise.resolve(null);
+    const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const t = setTimeout(() => ctl && ctl.abort(), 8000);
+    return fetch(CFG.ENDPOINT + "?karty=1", ctl ? { signal: ctl.signal } : {})
+      .then(r => r.json()).then(d => (d && d.ok && Array.isArray(d.cards) && d.cards.length ? d : null))
+      .catch(() => null).finally(() => clearTimeout(t));
+  };
+  const spoj = (zaklad, live) => {
+    if (!live) return zaklad.cards;
+    const stare = new Map(zaklad.cards.map(c => [String(c.number), c]));
+    const ok = new Set(zaklad.categories.map(k => k.id));
+    return live.cards.filter(c => (c.categories || []).some(id => ok.has(id))).map(c => {
+      const o = stare.get(String(c.number)) || {};
+      const k = { ...c, id: "k" + c.number, categories: c.categories.filter(id => ok.has(id)) };
+      if (!k.level) k.level = o.level || 1;
+      if (!k.annotation && o.annotation) k.annotation = o.annotation;
+      if (!("question" in c) && !("ask" in c)) { if (o.question) { k.question = o.question; if (o.questionRequired) k.questionRequired = true; } if (o.ask === false) k.ask = false; }
+      return k;
+    });
+  };
+  Promise.all([fetch("cards.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), zive()])
+    .then(([d, live]) => {
+      d.cards = spoj(d, live);
       DATA = d;
       cats = d.categories;
       d.cards.forEach(c => byId.set(c.id, c));
